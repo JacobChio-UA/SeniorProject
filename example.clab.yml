@@ -1,0 +1,72 @@
+# topology documentation: http://containerlab.dev/lab-examples/single-srl/
+name: 6-stage-clos
+topology:
+  nodes:
+    SS-AE-1:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:25.4R1.12
+    Sp-AW-1:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:25.4R1.12
+    SS-AW-1:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:25.4R1.12
+    Sp-AW-2:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:25.4R1.12
+    Lf-AW-1:
+      kind: juniper_vjunosswitch
+      image: vrnetlab/juniper_vjunos-switch:25.4R1.12
+    Lf-AW-2:
+      kind: juniper_vjunosswitch
+      image: vrnetlab/juniper_vjunos-switch:25.4R1.12
+    SS-Ci-1:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:25.4R1.12
+    Sp-Ci-1:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:25.4R1.12
+    Sp-Ci-2:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:25.4R1.12
+    Lf-Ci-1:
+      kind: juniper_vjunosswitch
+      image: vrnetlab/juniper_vjunos-switch:25.4R1.12
+    Lf-Ci-2:
+      kind: juniper_vjunosswitch
+      image: vrnetlab/juniper_vjunos-switch:25.4R1.12
+    Sp-AE-1:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:25.4R1.12
+    Sp-AE-2:
+      kind: juniper_vjunosrouter
+      image: vrnetlab/juniper_vjunos-router:25.4R1.12
+    Lf-AE-1:
+      kind: juniper_vjunosswitch
+      image: vrnetlab/juniper_vjunos-switch:25.4R1.12
+    Lf-AE-2:
+      kind: juniper_vjunosswitch
+      image: vrnetlab/juniper_vjunos-switch:25.4R1.12
+  links:
+    - endpoints: [ "SS-AE-1:xe-0/0/0", "Sp-AE-1:xe-0/0/0" ]
+    - endpoints: [ "Sp-AE-1:xe-0/0/1", "Lf-AE-1:xe-0/0/0" ]
+    - endpoints: [ "Lf-AE-2:xe-0/0/0", "Sp-AE-2:xe-0/0/0" ]
+    - endpoints: [ "Sp-AE-2:xe-0/0/1", "SS-AE-1:xe-0/0/1" ]
+    - endpoints: [ "Sp-AE-2:xe-0/0/2", "Sp-AE-1:xe-0/0/2" ]
+    - endpoints: [ "Sp-AE-1:xe-0/0/3", "Lf-AE-2:xe-0/0/1" ]
+    - endpoints: [ "Sp-AE-2:xe-0/0/3", "Lf-AE-1:xe-0/0/1" ]
+    - endpoints: [ "Sp-AW-1:xe-0/0/0", "SS-AW-1:xe-0/0/0" ]
+    - endpoints: [ "SS-AW-1:xe-0/0/1", "Sp-AW-2:xe-0/0/0" ]
+    - endpoints: [ "Sp-AW-2:xe-0/0/1", "Sp-AW-1:xe-0/0/1" ]
+    - endpoints: [ "Sp-AW-1:xe-0/0/2", "Lf-AW-2:xe-0/0/0" ]
+    - endpoints: [ "Lf-AW-2:xe-0/0/1", "Sp-AW-2:xe-0/0/2" ]
+    - endpoints: [ "Sp-AW-2:xe-0/0/3", "Lf-AW-1:xe-0/0/0" ]
+    - endpoints: [ "Lf-AW-1:xe-0/0/1", "Sp-AW-1:xe-0/0/3" ]
+    - endpoints: [ "SS-Ci-1:xe-0/0/0", "Sp-Ci-1:xe-0/0/0" ]
+    - endpoints: [ "Sp-Ci-1:xe-0/0/1", "Lf-Ci-1:xe-0/0/0" ]
+    - endpoints: [ "Lf-Ci-1:xe-0/0/1", "Sp-Ci-2:xe-0/0/0" ]
+    - endpoints: [ "Sp-Ci-2:xe-0/0/1", "Lf-Ci-2:xe-0/0/0" ]
+    - endpoints: [ "Sp-Ci-1:xe-0/0/2", "Lf-Ci-2:xe-0/0/1" ]
+    - endpoints: [ "Sp-Ci-2:xe-0/0/2", "SS-Ci-1:xe-0/0/1" ]
+    - endpoints: [ "SS-Ci-1:xe-0/0/2", "SS-AW-1:xe-0/0/2" ]
+    - endpoints: [ "SS-AW-1:xe-0/0/3", "SS-AE-1:xe-0/0/2" ]

@@ -1,0 +1,136 @@
+{
+  "freeTextAnnotations": [],
+  "freeShapeAnnotations": [],
+  "groupStyleAnnotations": [],
+  "networkNodeAnnotations": [],
+  "nodeAnnotations": [
+    {
+      "id": "SS-AE-1",
+      "position": {
+        "x": -217,
+        "y": 49
+      },
+      "icon": "pe",
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "SS-AW-1",
+      "position": {
+        "x": -63,
+        "y": 49
+      },
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "Sp-Ci-2",
+      "position": {
+        "x": 147,
+        "y": 105
+      },
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "SS-Ci-1",
+      "position": {
+        "x": 91,
+        "y": 49
+      },
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "Sp-Ci-1",
+      "position": {
+        "x": 35,
+        "y": 105
+      },
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "Lf-AW-2",
+      "position": {
+        "x": -7,
+        "y": 189
+      },
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "Lf-AW-1",
+      "position": {
+        "x": -119,
+        "y": 189
+      },
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "Sp-AW-2",
+      "position": {
+        "x": -7,
+        "y": 105
+      },
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "Sp-AW-1",
+      "position": {
+        "x": -119,
+        "y": 105
+      },
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "Sp-AE-2",
+      "position": {
+        "x": -161,
+        "y": 105
+      },
+      "icon": "pe",
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "Sp-AE-1",
+      "position": {
+        "x": -273,
+        "y": 105
+      },
+      "icon": "pe",
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "Lf-Ci-1",
+      "position": {
+        "x": 35,
+        "y": 189
+      },
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "Lf-Ci-2",
+      "position": {
+        "x": 147,
+        "y": 189
+      },
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "Lf-AE-2",
+      "position": {
+        "x": -161,
+        "y": 189
+      },
+      "icon": "pe",
+      "interfacePattern": "xe-0/0/{n:0}"
+    },
+    {
+      "id": "Lf-AE-1",
+      "position": {
+        "x": -273,
+        "y": 189
+      },
+      "icon": "pe",
+      "interfacePattern": "xe-0/0/{n:0}"
+    }
+  ],
+  "edgeAnnotations": [],
+  "aliasEndpointAnnotations": [],
+  "viewerSettings": {}
+}
